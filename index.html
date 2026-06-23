@@ -289,6 +289,7 @@
     .steps{ grid-template-columns:1fr 1fr; }
     .step{ border-right:none; border-bottom:1px solid var(--line-dark); padding-bottom:22px; margin-bottom:6px;}
     .about-grid{ grid-template-columns:1fr; }
+    .loc-grid{ grid-template-columns:1fr !important; }
     .hero-top{ flex-direction:column; }
   }
   @media (max-width: 560px){
@@ -309,6 +310,7 @@
       <ul>
         <li><a href="#stock">Stock</a></li>
         <li><a href="#freebies">Freebies</a></li>
+        <li><a href="#locations">Locations</a></li>
         <li><a href="#how">How it works</a></li>
         <li><a href="#about">About</a></li>
       </ul>
@@ -321,7 +323,7 @@
   <div class="hero-inner">
     <div class="hero-top">
       <div>
-        <span class="eyebrow" style="color:var(--brass)">Port Moresby · Home-based seller</span>
+        <span class="eyebrow" style="color:var(--brass)">Port Moresby · Shop, pickup points &amp; delivery</span>
         <h1>Genuine iPhones.<br>Good books.<br><em>Delivered to your door.</em></h1>
         <p class="lede">E.SALESpg sells original new &amp; pre-owned iPhones alongside a shelf of quality paperbacks — with free delivery across Port Moresby and a freebie in every box.</p>
         <div class="hero-ctas">
@@ -433,6 +435,41 @@
   </div>
 </section>
 
+<section id="locations" style="background:var(--cloud); border-top:1px solid var(--line-dark); border-bottom:1px solid var(--line-dark);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Where to find us</span>
+      <h2>One shop, plus pickup points across the city</h2>
+      <p>Browse books in person at our partner shop, or collect an iPhone order at one of our designated city pickup points — whatever's easiest for you.</p>
+    </div>
+
+    <div style="display:grid; grid-template-columns:1fr 1.3fr; gap:24px;" class="loc-grid">
+      <div class="stock-card" style="padding:26px;">
+        <span class="badge">Book browsing</span>
+        <h3 style="padding-right:0; margin-top:6px;">The Apo Meri Shop</h3>
+        <div class="meta" style="margin-top:10px; line-height:1.6;">
+          2142 Waigani Drive, Steamships Compound, Waigani<br>
+          Next to LABELS Secondhand
+        </div>
+        <div class="meta" style="margin-top:12px; opacity:0.7;">Browse and buy our paperback stock directly in-store.</div>
+      </div>
+
+      <div class="stock-card" style="padding:26px;">
+        <span class="badge">iPhone collection</span>
+        <h3 style="padding-right:0; margin-top:6px;">City pickup points</h3>
+        <div class="meta" style="margin-top:10px;">Arrange a face-to-face collection for online iPhone orders at:</div>
+        <ul style="margin:14px 0 0; padding:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:10px; font-size:14px;">
+          <li class="mono" style="color:var(--moss);">· Vision City (VC) Mega Mall</li>
+          <li class="mono" style="color:var(--moss);">· S&amp;S Waigani</li>
+          <li class="mono" style="color:var(--moss);">· 22 Fried Chicken, Boroko</li>
+          <li class="mono" style="color:var(--moss);">· RH Gordons</li>
+          <li class="mono" style="color:var(--moss);">· Meat Haus Carpark</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="how">
   <div class="wrap">
     <div class="section-head">
@@ -453,7 +490,7 @@
       <div class="step">
         <div class="n">03</div>
         <h3>Free delivery</h3>
-        <p>We drop it off anywhere within Port Moresby city limits at no extra charge.</p>
+        <p>Collect your iPhone at a city pickup point, browse books in person at The Apo Meri Shop, or have it delivered — your choice.</p>
       </div>
       <div class="step">
         <div class="n">04</div>
@@ -468,46 +505,5 @@
   <div class="wrap about-grid">
     <div>
       <span class="eyebrow">About us</span>
-      <h2 style="margin-top:10px; font-size:28px;">A home-based shop, run on trust</h2>
-      <p style="margin-top:18px;">E.SALESpg started as a small, home-based setup in Port Moresby — selling genuine new and pre-owned iPhones alongside a growing shelf of paperback books.</p>
-      <p>No showroom, no markups for overhead — just direct service, honest pricing, and free delivery to your door anywhere in the city.</p>
-    </div>
-    <div class="about-card">
-      <div class="row"><b>Based in</b><span class="val">Port Moresby</span></div>
-      <div class="row"><b>Delivery</b><span class="val">Free, city limits</span></div>
-      <div class="row"><b>Payment</b><span class="val">Cash / mobile transfer</span></div>
-      <div class="row"><b>Lay-by</b><span class="val">Not available</span></div>
-      <div class="row"><b>Freebies</b><span class="val">Case + protector + charger</span></div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="contact-top">
-      <h2>Ready to grab your next phone or your next read?</h2>
-      <div class="contact-links">
-        <a href="https://www.instagram.com/esalespg" target="_blank" rel="noopener">Instagram — @esalespg →</a>
-        <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook — E.SALESpg →</a>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 E.SALESpg, Port Moresby</span>
-      <span>Genuine stock · Free PoM delivery · Cash &amp; mobile transfer only</span>
-    </div>
-  </div>
-</footer>
-
-<script>
-  document.querySelectorAll('.tabbtn').forEach(btn=>{
-    btn.addEventListener('click', ()=>{
-      document.querySelectorAll('.tabbtn').forEach(b=>b.classList.remove('active'));
-      document.querySelectorAll('.tabpanel').forEach(p=>p.classList.remove('active'));
-      btn.classList.add('active');
-      document.getElementById('panel-'+btn.dataset.tab).classList.add('active');
-    });
-  });
-</script>
-
-</body>
-</html>
+      <h2 style="margin-top:10px; font-size:28px;">A digital store, with real places to meet</h2>
+      <p style="margin-top:18px;"
